@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+# Kept complete by wb project gitignore
+.idea/
+*.iml
+*.log
+.history/
