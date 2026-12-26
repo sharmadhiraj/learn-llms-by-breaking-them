@@ -1,0 +1,33 @@
+# Learn LLMs by Breaking Them
+
+> Nine short Python lessons that teach how large language models work by watching them fail: a real wrong answer, how it works inside, the fix, and the score before and after. For developers new to AI.
+
+## When to use
+
+Use it when you want to learn or teach tokens, attention, hallucination, context windows, embeddings, RAG, tool calling, agents, prompt injection or evals with small runnable examples and measured results.
+
+Not for: production code, training large models, or a benchmark of AI models. The test is 40 questions on 200 made-up reviews.
+
+## Facts
+
+- Runs with Python 3.9 or newer, nothing to install and no key: real model answers are saved in the repo
+- Works with any model that has an OpenAI-style chat address
+- No AI framework, plain Python
+- Hallucination: made-up answers of gpt-oss-120b fell from 18 to 4 to 0, of 24, by allowing "I don't know" and then showing it the reviews
+- Counting: 0 of 16 right with search (RAG) on three models, 16 of 16 with tools on both Claude models tested
+- Claude Haiku 5.5 with tools scored 39 of 40, the same as the larger Claude Sonnet 5.6
+- Licence: MIT
+
+## Run
+
+```sh
+git clone https://github.com/sharmadhiraj/learn-llms-by-breaking-them.git
+cd learn-llms-by-breaking-them
+python3 -m lessons.02_hallucination
+```
+
+## Links
+
+- [Repository](https://github.com/sharmadhiraj/learn-llms-by-breaking-them)
+- [Start here: the smallest language model](https://github.com/sharmadhiraj/learn-llms-by-breaking-them/blob/main/docs/00-next-word.md)
+- [Use any model](https://github.com/sharmadhiraj/learn-llms-by-breaking-them/blob/main/docs/use-any-model.md)

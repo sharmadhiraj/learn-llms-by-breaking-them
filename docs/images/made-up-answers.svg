@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<title>Learn LLMs by Breaking Them: made-up answers fall from 18 to 4 to 0</title>
+<rect width="1280" height="640" fill="#10141F"/>
+<text x="64" y="98" font-size="60" font-weight="700" fill="#FFFFFF">Learn LLMs by Breaking Them</text>
+<text x="64" y="148" font-size="29" fill="#A9B4C8">Short lessons in Python. Watch a model fail, see why, fix it.</text>
+<text x="64" y="226" font-size="29" font-weight="700" fill="#FFFFFF">“Which car does the audio lag in?”</text>
+<rect x="64" y="256" width="362" height="328" rx="20" fill="#1B2233"/>
+<text x="96" y="308" font-size="25" fill="#A9B4C8">Just ask</text>
+<text x="96" y="366" font-size="43" font-weight="700" fill="#FFFFFF">Toyota Camry</text>
+<text x="96" y="406" font-size="25" font-weight="700" fill="#FF6B6B">Made up</text>
+<text x="96" y="516" font-size="92" font-weight="700" fill="#FF6B6B">18</text>
+<text x="96" y="554" font-size="24" fill="#A9B4C8">made-up answers of 24</text>
+<rect x="459" y="256" width="362" height="328" rx="20" fill="#1B2233"/>
+<text x="491" y="308" font-size="25" fill="#A9B4C8">Let it say “I don’t know”</text>
+<text x="491" y="366" font-size="43" font-weight="700" fill="#FFFFFF">I don’t know</text>
+<text x="491" y="406" font-size="25" font-weight="700" fill="#FFC857">Honest</text>
+<text x="491" y="516" font-size="92" font-weight="700" fill="#FFC857">4</text>
+<text x="491" y="554" font-size="24" fill="#A9B4C8">made-up answers of 24</text>
+<rect x="854" y="256" width="362" height="328" rx="20" fill="#1B2233"/>
+<text x="886" y="308" font-size="25" fill="#A9B4C8">Show it the reviews</text>
+<text x="886" y="366" font-size="43" font-weight="700" fill="#FFFFFF">Mazda CX-5</text>
+<text x="886" y="406" font-size="25" font-weight="700" fill="#4ADE9C">Right</text>
+<text x="886" y="516" font-size="92" font-weight="700" fill="#4ADE9C">0</text>
+<text x="886" y="554" font-size="24" fill="#A9B4C8">made-up answers of 24</text>
+</svg>
