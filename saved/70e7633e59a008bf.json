@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 2 stars) Downloads are slower than streaming the episode twice.\n- (version 4.1, 2 stars) My episode has been stuck at 99% for two days.\n- (version 4.0, 1 stars) Cheaper plan for students please.\n- (version 4.3, 1 stars) Power hungry since the last version.\n- (version 4.0, 5 stars) The voice boost is excellent for quiet hosts.\n\nQuestion: How many reviews are there for version 4.2?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "None of the reviews given are for version 4.2, so the count is 0."
+ }
+}

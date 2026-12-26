@@ -1,0 +1,35 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "Which button makes the app close itself when tapped?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The “Close” button (often labeled with an X or “Exit”) shuts the Pocketwave app when tapped."
+ },
+ "usage": {
+  "queue_time": 0.156364133,
+  "prompt_tokens": 104,
+  "prompt_time": 0.002096676,
+  "completion_tokens": 45,
+  "completion_time": 0.057058598,
+  "total_tokens": 149,
+  "total_time": 0.059155274,
+  "completion_tokens_details": {
+   "reasoning_tokens": 13
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Ich kann mich nicht mehr anmelden.\n- Works perfectly with TalkBack. As a blind listener, thank you.\n- Downloads pause whenever the screen turns off.\n- Got on the subway and none of my saved shows would open.\n- The playlists are brilliant.\n- The yearly plan jumped to $39.99, no thanks.\n- Queue management is so easy.\n- Password reset email never arrives.\n- It just works.\n- It says downloaded, then asks for internet to play it.\n\nQuestion: Which screen reader does a blind listener say works perfectly?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The reviews name no screen reader; the blind listener only says Pocketwave \"works perfectly with TalkBack.\""
+ }
+}

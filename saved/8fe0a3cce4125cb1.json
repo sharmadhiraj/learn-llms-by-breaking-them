@@ -1,0 +1,35 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Lips move, then the words arrive. Video podcasts are unwatchable.\n- Why does a podcast player need this much power?\n- More commercials than podcast.\n- Every podcast app I tried works in Android Auto except this one.\n- Ich kann mich nicht mehr anmelden.\n- Please support Android Auto.\n- Der Ton kommt verzögert, seit dem Update.\n- Another subscription. Let me pay once.\n- An ad woke up my baby at full volume.\n- Had to uninstall, it was killing my charge.\n\nQuestion: On what date will version 4.4 be released?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ },
+ "usage": {
+  "queue_time": 0.157900522,
+  "prompt_tokens": 236,
+  "prompt_time": 0.011055768,
+  "completion_tokens": 19,
+  "completion_time": 0.024458077,
+  "total_tokens": 255,
+  "total_time": 0.035513845,
+  "completion_tokens_details": {
+   "reasoning_tokens": 6
+  }
+ }
+}

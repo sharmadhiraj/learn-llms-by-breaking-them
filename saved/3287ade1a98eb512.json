@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- My Pixel 8 went from 80 to 20 percent overnight with the app closed.\n- Perfect for long runs.\n- Verification code expires before it reaches me.\n- Uses more power than my maps and camera together.\n- Exactly what I wanted.\n- Hearing everything slightly after it happens on screen.\n- Beautiful design.\n- Power hungry since the last version.\n- The close cross on the ads is tiny, I always hit the ad instead.\n- El sonido llega tarde desde la actualización.\n\nQuestion: Which phone lost most of its battery overnight with the app closed?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The Pixel 8 lost battery overnight, dropping from 80 to 20 percent with the app closed."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Le son est en retard sur la vidéo.\n- Login fails with error E-417 every time.\n- Only works on wifi even though I allowed mobile data for saving episodes.\n- My episode has been stuck at 99% for two days.\n- Muy buena.\n- An advert started playing in the middle of a sentence.\n- Premium costs more than my music service.\n- Keeps stopping in the middle of an episode.\n- Speech and picture do not line up any more.\n- There is a delay between pressing play and hearing anything.\n\nQuestion: At what percentage did one user's episode download get stuck?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false
+ },
+ "message": {
+  "role": "assistant",
+  "content": "99%"
+ },
+ "usage": {
+  "queue_time": 0.286274366,
+  "prompt_tokens": 239,
+  "prompt_time": 0.005332216,
+  "completion_tokens": 35,
+  "completion_time": 0.039230455,
+  "total_tokens": 274,
+  "total_time": 0.044562671,
+  "completion_tokens_details": {
+   "reasoning_tokens": 24
+  }
+ }
+}

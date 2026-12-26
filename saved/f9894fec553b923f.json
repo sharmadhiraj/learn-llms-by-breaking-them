@@ -1,0 +1,36 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-20b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.0, 4 stars) Please support Android Auto.\n- (version 4.0, 4 stars) Android Auto support would make this my only player.\n- (version 4.2, 3 stars) Waiting for Android Auto since I installed it.\n- (version 4.3, 4 stars) Bitte Android Auto unterstützen.\n- (version 4.2, 4 stars) Falta compatibilidad con Android Auto.\n\nQuestion: How many reviews ask for Android Auto or car screen support?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false,
+  "max_completion_tokens": 3500
+ },
+ "message": {
+  "role": "assistant",
+  "content": "5"
+ },
+ "usage": {
+  "queue_time": 0.155975315,
+  "prompt_tokens": 234,
+  "prompt_time": 0.013309914,
+  "completion_tokens": 34,
+  "completion_time": 0.035897602,
+  "total_tokens": 268,
+  "total_time": 0.049207516,
+  "completion_tokens_details": {
+   "reasoning_tokens": 24
+  }
+ }
+}

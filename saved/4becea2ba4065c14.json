@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.0, 1 stars) Too many ads.\n- (version 4.0, 1 stars) The ads are louder than the show.\n- (version 4.0, 1 stars) I would stay if there were half as many ads.\n- (version 4.0, 1 stars) Price went up and nothing got better.\n- (version 4.0, 1 stars) The close cross on the ads is tiny, I always hit the ad instead.\n\nQuestion: How many reviews complain about the price?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "1 review complains about the price."
+ }
+}

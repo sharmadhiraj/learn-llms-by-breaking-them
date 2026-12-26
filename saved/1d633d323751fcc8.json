@@ -1,0 +1,126 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-20b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only what the tools return. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Which earbuds did a user name when complaining that audio is behind the picture?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false,
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_reviews",
+     "description": "Finds the 5 reviews closest to a query. Use it for details, never for counting.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string",
+        "description": "What to look for, e.g. battery overnight"
+       }
+      },
+      "required": [
+       "query"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "count_reviews",
+     "description": "Counts all reviews that match every filter. Use it for any how many question.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string",
+        "enum": [
+         "any",
+         "sound_delay",
+         "battery",
+         "downloads",
+         "ads",
+         "login",
+         "crash",
+         "sleep_timer",
+         "android_auto",
+         "price",
+         "praise"
+        ]
+       },
+       "version": {
+        "type": "string",
+        "enum": [
+         "any",
+         "4.0",
+         "4.1",
+         "4.2",
+         "4.3"
+        ]
+       },
+       "stars": {
+        "type": "string",
+        "enum": [
+         "any",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5"
+        ]
+       }
+      },
+      "required": [
+       "topic",
+       "version",
+       "stars"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ],
+  "max_completion_tokens": 3500
+ },
+ "message": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "fc_df266d6c-ab8f-410b-9e40-b226dc94b370",
+    "type": "function",
+    "function": {
+     "name": "search_reviews",
+     "arguments": "{\"query\":\"audio behind the picture earbuds\"}"
+    }
+   }
+  ],
+  "content": ""
+ },
+ "usage": {
+  "queue_time": 0.317228795,
+  "prompt_tokens": 350,
+  "prompt_time": 0.006851719,
+  "completion_tokens": 37,
+  "completion_time": 0.037585278,
+  "total_tokens": 387,
+  "total_time": 0.044436997,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10
+  }
+ }
+}

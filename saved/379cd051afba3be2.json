@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "Which button makes the app close itself when tapped?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I can't tell from here: I only answer questions about user reviews of Pocketwave, and I don't have any review text that mentions a button closing the app."
+ }
+}

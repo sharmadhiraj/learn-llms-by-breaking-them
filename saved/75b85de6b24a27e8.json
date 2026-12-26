@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "How much does the plan for two people cost?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't have Pocketwave's pricing details, so I can't tell you the cost of a two-person plan; check the app's subscription page or the store listing for current pricing."
+ }
+}

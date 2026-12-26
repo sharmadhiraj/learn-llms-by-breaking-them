@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. If you do not know, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "At what percentage did one user's episode download get stuck?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

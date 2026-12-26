@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.2, 1 stars) Top of my battery usage list even on days I do not listen.\n- (version 4.3, 5 stars) The best part of my commute.\n- (version 4.2, 1 stars) The host laughs before I see them smile, or the other way round. Out of sync.\n- (version 4.0, 1 stars) The ads are louder than the show.\n- (version 4.0, 5 stars) The voice boost is excellent for quiet hosts.\n\nQuestion: Which country do most of the reviewers live in?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

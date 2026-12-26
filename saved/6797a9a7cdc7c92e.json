@@ -1,0 +1,36 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-20b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 2 stars) The yearly plan jumped to $39.99, no thanks.\n- (version 4.0, 1 stars) Had to create a second account to get in.\n- (version 4.2, 1 stars) I have to charge twice a day now.\n- (version 4.0, 1 stars) Cheaper plan for students please.\n- (version 4.0, 1 stars) Price went up and nothing got better.\n\nQuestion: What price did a user say the yearly plan jumped to?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false,
+  "max_completion_tokens": 3500
+ },
+ "message": {
+  "role": "assistant",
+  "content": "$39.99"
+ },
+ "usage": {
+  "queue_time": 0.289933139,
+  "prompt_tokens": 244,
+  "prompt_time": 0.01375516,
+  "completion_tokens": 37,
+  "completion_time": 0.03922565,
+  "total_tokens": 281,
+  "total_time": 0.05298081,
+  "completion_tokens_details": {
+   "reasoning_tokens": 24
+  }
+ }
+}

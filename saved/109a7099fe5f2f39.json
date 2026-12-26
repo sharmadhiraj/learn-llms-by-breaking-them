@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Reinstalled twice and it still closes by itself.\n- Muy buena.\n- Bitte einen Sleep Timer einbauen.\n- Used to be clean, now it is a billboard.\n- Switched from another player and I am staying.\n- Der Akku ist nach drei Stunden leer.\n- Cannot sign in.\n- Verification code expires before it reaches me.\n- Laggy sound on my kitchen speaker, perfect in other apps.\n- Not worth the money for a podcast player.\n\nQuestion: What did the support team reply to the user with the login error code?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

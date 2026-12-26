@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.2, 1 stars) Saved episodes vanish when I go offline.\n- (version 4.0, 1 stars) Episodes download again and again and fill my storage.\n- (version 4.1, 2 stars) Downloads are slower than streaming the episode twice.\n- (version 4.1, 2 stars) Queue ten episodes, get three.\n- (version 4.0, 1 stars) Downloads pause whenever the screen turns off.\n\nQuestion: How many reviews complain about downloads or offline episodes?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "4 reviews clearly complain about downloads or offline episodes (5 if the queue complaint refers to downloading, which it doesn't say)."
+ }
+}

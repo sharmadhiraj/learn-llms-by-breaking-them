@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.2, 2 stars) My Pixel 8 went from 80 to 20 percent overnight with the app closed.\n- (version 4.2, 1 stars) Turning the phone sideways kills the app.\n- (version 4.1, 2 stars) Closes itself whenever I tap the share button.\n- (version 4.0, 1 stars) Reinstalled twice and it still closes by itself.\n- (version 4.2, 1 stars) Full screen ad every time I open the app.\n\nQuestion: How many reviews complain that the app crashes, freezes or closes itself?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "3 reviews complain that the app crashes or closes itself (the ones about turning the phone sideways, tapping the share button, and reinstalling twice)."
+ }
+}

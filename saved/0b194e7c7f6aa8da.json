@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.2, 1 stars) Top of my battery usage list even on days I do not listen.\n- (version 4.2, 1 stars) Eats my battery alive.\n- (version 4.0, 1 stars) Ads for gambling, really? My kids use this tablet.\n- (version 4.1, 1 stars) Half a second of lag on every tap. Drives me mad.\n- (version 4.2, 3 stars) Battery drain is awful in the background.\n\nQuestion: How many reviews of version 4.3 complain about battery use?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

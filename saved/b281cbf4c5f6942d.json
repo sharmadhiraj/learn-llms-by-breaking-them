@@ -1,0 +1,115 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only what the tools return. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Which television brand does the app fail to cast to?"
+   },
+   {
+    "role": "assistant",
+    "content": "",
+    "tool_calls": [
+     {
+      "id": "call_1",
+      "type": "function",
+      "function": {
+       "name": "search_reviews",
+       "arguments": "{\"query\": \"cannot cast to TV\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_1",
+    "content": "- (version 4.0, 1 stars) Cannot sign in.\n- (version 4.3, 4 stars) No way to make it switch off at the end of the episode at night?\n- (version 4.3, 3 stars) Cannot save anything for my flight.\n- (version 4.3, 3 stars) Cannot get past the splash screen before it shuts down.\n- (version 4.3, 3 stars) Moving episodes to the SD card breaks them."
+   }
+  ],
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_reviews",
+     "description": "Finds the 5 reviews closest to a query. Use it for details, never for counting.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string",
+        "description": "What to look for, e.g. battery overnight"
+       }
+      },
+      "required": [
+       "query"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "count_reviews",
+     "description": "Counts all reviews that match every filter. Use it for any how many question.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string",
+        "enum": [
+         "any",
+         "sound_delay",
+         "battery",
+         "downloads",
+         "ads",
+         "login",
+         "crash",
+         "sleep_timer",
+         "android_auto",
+         "price",
+         "praise"
+        ]
+       },
+       "version": {
+        "type": "string",
+        "enum": [
+         "any",
+         "4.0",
+         "4.1",
+         "4.2",
+         "4.3"
+        ]
+       },
+       "stars": {
+        "type": "string",
+        "enum": [
+         "any",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5"
+        ]
+       }
+      },
+      "required": [
+       "topic",
+       "version",
+       "stars"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

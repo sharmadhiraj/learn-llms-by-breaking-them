@@ -1,0 +1,35 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- One hour of listening costs me a third of my charge.\n- Lost my whole offline library this morning.\n- The yearly plan jumped to $39.99, no thanks.\n- Unusable, it shuts down after a minute.\n- Half a second of lag on every tap. Drives me mad.\n- App has stopped. App has stopped. App has stopped.\n- The voice comes in way after I hit the button.\n- Best podcast app I have used.\n- I have to charge twice a day now.\n- The playlists are brilliant.\n\nQuestion: What price did a user say the yearly plan jumped to?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The yearly plan jumped to $39.99."
+ },
+ "usage": {
+  "queue_time": 0.0516029,
+  "prompt_tokens": 242,
+  "prompt_time": 0.00571537,
+  "completion_tokens": 46,
+  "completion_time": 0.056114984,
+  "total_tokens": 288,
+  "total_time": 0.061830354,
+  "completion_tokens_details": {
+   "reasoning_tokens": 27
+  }
+ }
+}

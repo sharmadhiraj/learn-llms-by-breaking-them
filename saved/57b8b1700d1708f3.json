@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.0, 4 stars) Please support Android Auto.\n- (version 4.0, 4 stars) Android Auto support would make this my only player.\n- (version 4.2, 3 stars) Waiting for Android Auto since I installed it.\n- (version 4.3, 4 stars) Bitte Android Auto unterstützen.\n- (version 4.2, 4 stars) Falta compatibilidad con Android Auto.\n\nQuestion: How many reviews ask for Android Auto or car screen support?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "All 5 reviews ask for Android Auto or car screen support."
+ }
+}

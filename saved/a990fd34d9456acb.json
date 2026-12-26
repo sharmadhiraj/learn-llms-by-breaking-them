@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "Who founded the company behind the app?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't have information about who founded the company behind Pocketwave, and my role here is limited to answering questions about user reviews of the app."
+ }
+}

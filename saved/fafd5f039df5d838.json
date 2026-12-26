@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Simple, clean and fast.\n- More commercials than podcast.\n- Turning the phone sideways kills the app.\n- Everything I need in one place.\n- Top of my battery usage list even on days I do not listen.\n- Quits every time I open my playlist.\n- The playlists are brilliant.\n- Wonderful for history shows.\n- I press pause and it keeps talking for two more seconds.\n- Premium costs more than my music service.\n\nQuestion: Which rival app did the user who switched come from?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

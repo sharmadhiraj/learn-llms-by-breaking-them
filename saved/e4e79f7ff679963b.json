@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.3, 5 stars) Works perfectly with TalkBack. As a blind listener, thank you.\n- (version 4.2, 1 stars) Why does a podcast player need this much power?\n- (version 4.0, 1 stars) Downloads pause whenever the screen turns off.\n- (version 4.0, 3 stars) Every other player has a sleep timer. Why not this one?\n- (version 4.0, 4 stars) I listen in bed, so auto stop would help a lot.\n\nQuestion: Which screen reader does a blind listener say works perfectly?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The reviews don't name a screen reader; the blind listener only says the app \"works perfectly with TalkBack.\""
+ }
+}

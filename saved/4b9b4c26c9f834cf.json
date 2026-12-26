@@ -1,0 +1,36 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-20b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 1 stars) Why is there a gap before the audio starts now?\n- (version 4.1, 2 stars) Audio lag on Bluetooth, about a second behind.\n- (version 4.1, 1 stars) Noticeable audio delay with every pair of earbuds I own.\n- (version 4.1, 1 stars) Audio lags in my Mazda CX-5 but the radio is fine.\n- (version 4.2, 1 stars) Late audio again. How did this pass testing?\n\nQuestion: Which earbuds did a user name when complaining that audio is behind the picture?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false,
+  "max_completion_tokens": 3500
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ },
+ "usage": {
+  "queue_time": 0.356307704,
+  "prompt_tokens": 258,
+  "prompt_time": 0.015126444,
+  "completion_tokens": 46,
+  "completion_time": 0.053257988,
+  "total_tokens": 304,
+  "total_time": 0.068384432,
+  "completion_tokens_details": {
+   "reasoning_tokens": 33
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.2, 2 stars) My Pixel 8 went from 80 to 20 percent overnight with the app closed.\n- (version 4.2, 1 stars) Turning the phone sideways kills the app.\n- (version 4.3, 4 stars) No way to make it switch off at the end of the episode at night?\n- (version 4.1, 4 stars) Every podcast app I tried works in Android Auto except this one.\n- (version 4.1, 2 stars) App has stopped. App has stopped. App has stopped.\n\nQuestion: Which television brand does the app fail to cast to?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

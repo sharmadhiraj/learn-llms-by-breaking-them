@@ -1,0 +1,36 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-20b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 3 stars) I need it to stop after 45 minutes when I fall asleep.\n- (version 4.0, 4 stars) Please add a sleep timer.\n- (version 4.0, 4 stars) I listen in bed, so auto stop would help a lot.\n- (version 4.3, 3 stars) I force stop it every night or I wake up to a dead phone.\n- (version 4.0, 1 stars) Unusable, it shuts down after a minute.\n\nQuestion: After how many minutes does a user want playback to stop when falling asleep?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false,
+  "max_completion_tokens": 3500
+ },
+ "message": {
+  "role": "assistant",
+  "content": "45 minutes."
+ },
+ "usage": {
+  "queue_time": 0.315006951,
+  "prompt_tokens": 258,
+  "prompt_time": 0.017424397,
+  "completion_tokens": 41,
+  "completion_time": 0.042213856,
+  "total_tokens": 299,
+  "total_time": 0.059638253,
+  "completion_tokens_details": {
+   "reasoning_tokens": 29
+  }
+ }
+}

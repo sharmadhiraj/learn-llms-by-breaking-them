@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.0, 5 stars) The speed control helps me learn Portuguese.\n- (version 4.1, 1 stars) There is a delay between pressing play and hearing anything.\n- (version 4.0, 5 stars) The voice boost is excellent for quiet hosts.\n- (version 4.3, 4 stars) Would love to control it from the car screen.\n- (version 4.3, 3 stars) Banner covers the pause control.\n\nQuestion: Which language is a user learning with the speed control?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "Portuguese."
+ }
+}

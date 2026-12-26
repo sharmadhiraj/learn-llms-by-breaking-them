@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "What did the support team reply to the user with the login error code?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I can't see the support team's reply, since I have no access to the user's review data or any support records in this conversation, so please paste the reply here and I'll help."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "What is the job of the user who wants the app on the dashboard screen?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't have any review data in front of me, so I can't tell what job the user who wants the dashboard screen has; please share the review text or tell me which review you mean."
+ }
+}

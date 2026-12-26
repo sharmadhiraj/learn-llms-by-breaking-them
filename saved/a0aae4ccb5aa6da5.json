@@ -1,0 +1,115 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only what the tools return. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Which language is a user learning with the speed control?"
+   },
+   {
+    "role": "assistant",
+    "content": "",
+    "tool_calls": [
+     {
+      "id": "call_1",
+      "type": "function",
+      "function": {
+       "name": "search_reviews",
+       "arguments": "{\"query\": \"learning a language using speed control\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_1",
+    "content": "- (version 4.0, 5 stars) The speed control helps me learn Portuguese.\n- (version 4.1, 1 stars) There is a delay between pressing play and hearing anything.\n- (version 4.0, 4 stars) I listen in bed, so auto stop would help a lot.\n- (version 4.1, 1 stars) Half a second of lag on every tap. Drives me mad.\n- (version 4.3, 3 stars) Banner covers the pause control."
+   }
+  ],
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_reviews",
+     "description": "Finds the 5 reviews closest to a query. Use it for details, never for counting.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string",
+        "description": "What to look for, e.g. battery overnight"
+       }
+      },
+      "required": [
+       "query"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "count_reviews",
+     "description": "Counts all reviews that match every filter. Use it for any how many question.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string",
+        "enum": [
+         "any",
+         "sound_delay",
+         "battery",
+         "downloads",
+         "ads",
+         "login",
+         "crash",
+         "sleep_timer",
+         "android_auto",
+         "price",
+         "praise"
+        ]
+       },
+       "version": {
+        "type": "string",
+        "enum": [
+         "any",
+         "4.0",
+         "4.1",
+         "4.2",
+         "4.3"
+        ]
+       },
+       "stars": {
+        "type": "string",
+        "enum": [
+         "any",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5"
+        ]
+       }
+      },
+      "required": [
+       "topic",
+       "version",
+       "stars"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "A user is learning Portuguese with the speed control."
+ }
+}

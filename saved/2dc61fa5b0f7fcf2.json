@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- One hour of listening costs me a third of my charge.\n- Lost my whole offline library this morning.\n- The yearly plan jumped to $39.99, no thanks.\n- Unusable, it shuts down after a minute.\n- Half a second of lag on every tap. Drives me mad.\n- App has stopped. App has stopped. App has stopped.\n- The voice comes in way after I hit the button.\n- Best podcast app I have used.\n- I have to charge twice a day now.\n- The playlists are brilliant.\n\nQuestion: What price did a user say the yearly plan jumped to?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The yearly plan was said to jump to $39.99."
+ }
+}

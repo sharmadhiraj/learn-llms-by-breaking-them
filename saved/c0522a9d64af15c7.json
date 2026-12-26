@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 2 stars) More commercials than podcast.\n- (version 4.1, 5 stars) Best podcast app I have used.\n- (version 4.2, 1 stars) Top of my battery usage list even on days I do not listen.\n- (version 4.0, 5 stars) I recommend it to everyone.\n- (version 4.0, 4 stars) I listen in bed, so auto stop would help a lot.\n\nQuestion: Which podcast do reviewers listen to most?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

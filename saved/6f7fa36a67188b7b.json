@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- I understand you need money, but an ad per tap is too much.\n- The speed control helps me learn Portuguese.\n- Please bring it to the car, big buttons and all.\n- Se cierra sola todo el tiempo.\n- Opens, white screen, gone.\n- Banner covers the pause control.\n- Premium is too expensive.\n- Stuck on the sign in screen.\n- Downloads pause whenever the screen turns off.\n- Dies as soon as a call comes in.\n\nQuestion: Which language is a user learning with the speed control?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The reviewer says the speed control helps them learn Portuguese."
+ }
+}

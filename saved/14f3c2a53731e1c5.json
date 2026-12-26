@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Audio lags in my Mazda CX-5 but the radio is fine.\n- Power hungry since the last version.\n- The speed control helps me learn Portuguese.\n- I am a truck driver and need this on the dashboard screen.\n- Bitte Android Auto unterstützen.\n- Love it.\n- Waiting for Android Auto since I installed it.\n- My whole family listens with it.\n- Really well made.\n- Price went up and nothing got better.\n\nQuestion: Which podcast do reviewers listen to most?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

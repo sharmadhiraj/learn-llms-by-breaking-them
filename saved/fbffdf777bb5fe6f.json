@@ -1,0 +1,35 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. If you do not know, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Which car model did a user say the audio lags in?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ },
+ "usage": {
+  "queue_time": 0.15356379,
+  "prompt_tokens": 121,
+  "prompt_time": 0.002743382,
+  "completion_tokens": 34,
+  "completion_time": 0.041285425,
+  "total_tokens": 155,
+  "total_time": 0.044028807,
+  "completion_tokens_details": {
+   "reasoning_tokens": 21
+  }
+ }
+}

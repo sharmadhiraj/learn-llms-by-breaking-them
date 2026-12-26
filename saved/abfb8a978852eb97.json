@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Consume muchísima batería.\n- Opens, white screen, gone.\n- It just works.\n- Auto download picks the wrong shows and skips the new ones.\n- Me encanta.\n- Cannot get past the splash screen before it shuts down.\n- Demasiados anuncios.\n- Smooth and reliable.\n- Crashes on start.\n- Quits every time I open my playlist.\n\nQuestion: Who founded the company behind the app?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

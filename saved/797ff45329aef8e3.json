@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Great player, but my phone is flat by the evening.\n- It says downloaded, then asks for internet to play it.\n- Search is quick and accurate.\n- Why does a podcast player need this much power?\n- Fake download buttons in the ads.\n- Banner covers the pause control.\n- Audio lags in my Mazda CX-5 but the radio is fine.\n- Premium costs more than my music service.\n- Viel zu teuer.\n- Why is there a gap before the audio starts now?\n\nQuestion: Which car model did a user say the audio lags in?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "Mazda CX-5."
+ }
+}

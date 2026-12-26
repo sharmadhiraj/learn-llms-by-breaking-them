@@ -1,0 +1,35 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Five stars, keep going.\n- Missing a sleep function.\n- Crash after crash since I changed phones.\n- The best part of my commute.\n- Closes itself whenever I tap the share button.\n- Login fails with error E-417 every time.\n- Cannot save anything for my flight.\n- Eats my battery alive.\n- I closed an ad and another one opened.\n- Had to create a second account to get in.\n\nQuestion: Which button makes the app close itself when tapped?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The share button."
+ },
+ "usage": {
+  "queue_time": 0.275659029,
+  "prompt_tokens": 217,
+  "prompt_time": 0.004758859,
+  "completion_tokens": 20,
+  "completion_time": 0.027217117,
+  "total_tokens": 237,
+  "total_time": 0.031975976,
+  "completion_tokens_details": {
+   "reasoning_tokens": 7
+  }
+ }
+}

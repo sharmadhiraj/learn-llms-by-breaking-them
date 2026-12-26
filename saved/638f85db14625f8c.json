@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "After how many minutes does a user want playback to stop when falling asleep?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't have any review data in front of me, so I can't tell you what minute threshold users asked for in their sleep-timer feedback."
+ }
+}

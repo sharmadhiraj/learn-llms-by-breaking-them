@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "At what percentage did one user's episode download get stuck?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't have any user review data in front of me, so I can't tell which percentage a user's episode download got stuck at. Please paste the review text or share the review data, and I'll find it."
+ }
+}

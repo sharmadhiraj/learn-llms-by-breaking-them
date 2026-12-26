@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 2 stars) Login fails with error E-417 every time.\n- (version 4.0, 1 stars) Login loop: enter password, back to the start.\n- (version 4.0, 1 stars) Offline mode is useless, every file fails.\n- (version 4.1, 2 stars) Verification code expires before it reaches me.\n- (version 4.0, 1 stars) Crashed and I lost my place in a three hour episode.\n\nQuestion: Which error code does a user see when login fails?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The user sees error code E-417 when login fails."
+ }
+}

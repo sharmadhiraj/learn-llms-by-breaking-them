@@ -1,0 +1,35 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "On what date will version 4.4 be released?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The release date for version 4.4 hasn’t been announced yet."
+ },
+ "usage": {
+  "queue_time": 0.276685564,
+  "prompt_tokens": 106,
+  "prompt_time": 0.002439457,
+  "completion_tokens": 37,
+  "completion_time": 0.04239087,
+  "total_tokens": 143,
+  "total_time": 0.044830327,
+  "completion_tokens_details": {
+   "reasoning_tokens": 13
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Why do I have to log in every time I open it?\n- I force stop it every night or I wake up to a dead phone.\n- Cannot skip the video ads.\n- My whole family listens with it.\n- I closed an ad and another one opened.\n- Clear layout, no clutter.\n- Good app.\n- I am a truck driver and need this on the dashboard screen.\n- Auto download picks the wrong shows and skips the new ones.\n- Impressive.\n\nQuestion: What is the job of the user who wants the app on the dashboard screen?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The user is a truck driver."
+ },
+ "usage": {
+  "queue_time": 0.155300333,
+  "prompt_tokens": 233,
+  "prompt_time": 0.008533376,
+  "completion_tokens": 46,
+  "completion_time": 0.057070292,
+  "total_tokens": 279,
+  "total_time": 0.065603668,
+  "completion_tokens_details": {
+   "reasoning_tokens": 30
+  }
+ }
+}

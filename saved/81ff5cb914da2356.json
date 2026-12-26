@@ -1,0 +1,36 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-20b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 2 stars) The yearly plan jumped to $39.99, no thanks.\n- (version 4.2, 1 stars) Had to uninstall, it was killing my charge.\n- (version 4.2, 2 stars) My Pixel 8 went from 80 to 20 percent overnight with the app closed.\n- (version 4.0, 1 stars) I understand you need money, but an ad per tap is too much.\n- (version 4.0, 1 stars) Login loop: enter password, back to the start.\n\nQuestion: How much money was paid back to the user who cancelled?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false,
+  "max_completion_tokens": 3500
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ },
+ "usage": {
+  "queue_time": 0.281333388,
+  "prompt_tokens": 264,
+  "prompt_time": 0.012930741,
+  "completion_tokens": 26,
+  "completion_time": 0.027650801,
+  "total_tokens": 290,
+  "total_time": 0.040581542,
+  "completion_tokens_details": {
+   "reasoning_tokens": 13
+  }
+ }
+}

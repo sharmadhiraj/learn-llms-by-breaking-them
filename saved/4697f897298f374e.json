@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Android Auto support would make this my only player.\n- It just works.\n- Le son est en retard sur la vidéo.\n- Simple, clean and fast.\n- The host laughs before I see them smile, or the other way round. Out of sync.\n- Offline mode is useless, every file fails.\n- Der Ton kommt verzögert, seit dem Update.\n- Keeps stopping in the middle of an episode.\n- Keeps the phone awake. Warm in my pocket all day.\n- Better than the famous ones.\n\nQuestion: What do reviewers dislike most about the smartwatch version?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

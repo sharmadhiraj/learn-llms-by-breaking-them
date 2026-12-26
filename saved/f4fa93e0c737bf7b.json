@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 3 stars) I need it to stop after 45 minutes when I fall asleep.\n- (version 4.0, 4 stars) Please add a sleep timer.\n- (version 4.0, 4 stars) I listen in bed, so auto stop would help a lot.\n- (version 4.3, 3 stars) I force stop it every night or I wake up to a dead phone.\n- (version 4.0, 1 stars) Unusable, it shuts down after a minute.\n\nQuestion: After how many minutes does a user want playback to stop when falling asleep?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "45 minutes, based on the first review (version 4.1, 3 stars)."
+ }
+}

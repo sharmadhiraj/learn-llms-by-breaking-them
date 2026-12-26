@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Great player, but my phone is flat by the evening.\n- Premium is too expensive.\n- Bitte Android Auto unterstützen.\n- Skipping back takes ages before I hear the voice again.\n- I recommend it to everyone.\n- Does not show up in my car display.\n- Five ads in a row before a ten minute episode.\n- Demasiados anuncios.\n- Good app, but it plays all night. Let me set when it stops.\n- Files get saved but have zero length.\n\nQuestion: How many ads in a row did a user get before a ten minute episode?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "Five ads in a row."
+ }
+}

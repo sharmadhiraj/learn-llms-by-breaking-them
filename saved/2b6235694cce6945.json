@@ -1,0 +1,36 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-20b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 3 stars) I am a truck driver and need this on the dashboard screen.\n- (version 4.2, 1 stars) Full screen ad every time I open the app.\n- (version 4.0, 1 stars) Stuck on the sign in screen.\n- (version 4.0, 1 stars) Downloads pause whenever the screen turns off.\n- (version 4.0, 5 stars) Great app, thank you.\n\nQuestion: What is the job of the user who wants the app on the dashboard screen?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false,
+  "max_completion_tokens": 3500
+ },
+ "message": {
+  "role": "assistant",
+  "content": "The user is a truck driver."
+ },
+ "usage": {
+  "queue_time": 0.255155548,
+  "prompt_tokens": 246,
+  "prompt_time": 0.012201211,
+  "completion_tokens": 68,
+  "completion_time": 0.073708442,
+  "total_tokens": 314,
+  "total_time": 0.085909653,
+  "completion_tokens_details": {
+   "reasoning_tokens": 52
+  }
+ }
+}

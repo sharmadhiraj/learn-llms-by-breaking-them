@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Full screen ad every time I open the app.\n- Demasiado caro.\n- My Pixel 8 went from 80 to 20 percent overnight with the app closed.\n- Pop up ads while I am driving are dangerous.\n- Good app, but it plays all night. Let me set when it stops.\n- I would stay if there were half as many ads.\n- I listen in bed, so auto stop would help a lot.\n- Better than the famous ones.\n- I need it to stop after 45 minutes when I fall asleep.\n- Ich kann mich nicht mehr anmelden.\n\nQuestion: How many times has the app been installed?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

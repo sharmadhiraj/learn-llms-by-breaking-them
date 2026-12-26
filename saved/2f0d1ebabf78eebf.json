@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- My Pixel 8 went from 80 to 20 percent overnight with the app closed.\n- Speech and picture do not line up any more.\n- I would buy it for a one time price, never monthly.\n- Uses more power than my maps and camera together.\n- Typing in the search box makes it disappear to the home screen.\n- Please bring it to the car, big buttons and all.\n- Simple, clean and fast.\n- Bluetooth delay makes interviews painful to follow.\n- Cannot get past the splash screen before it shuts down.\n- I listen in bed, so auto stop would help a lot.\n\nQuestion: How much does the plan for two people cost?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

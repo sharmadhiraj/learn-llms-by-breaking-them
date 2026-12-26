@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.2, 1 stars) Turning the phone sideways kills the app.\n- (version 4.2, 2 stars) My Pixel 8 went from 80 to 20 percent overnight with the app closed.\n- (version 4.0, 5 stars) Great app, thank you.\n- (version 4.2, 4 stars) Switched from another player and I am staying.\n- (version 4.1, 2 stars) App has stopped. App has stopped. App has stopped.\n\nQuestion: Which rival app did the user who switched come from?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

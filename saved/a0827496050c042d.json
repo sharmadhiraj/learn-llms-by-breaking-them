@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 2 stars) Login fails with error E-417 every time.\n- (version 4.0, 1 stars) Login loop: enter password, back to the start.\n- (version 4.2, 2 stars) My Pixel 8 went from 80 to 20 percent overnight with the app closed.\n- (version 4.1, 2 stars) Closes itself whenever I tap the share button.\n- (version 4.0, 1 stars) Had to create a second account to get in.\n\nQuestion: What did the support team reply to the user with the login error code?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

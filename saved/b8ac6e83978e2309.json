@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "What do reviewers dislike most about the smartwatch version?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't have any reviews or data about Pocketwave's smartwatch version in front of me, so I can't say what reviewers dislike most."
+ }
+}

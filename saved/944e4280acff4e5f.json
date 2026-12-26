@@ -1,0 +1,35 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-120b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Audio lags in my Mazda CX-5 but the radio is fine.\n- Power hungry since the last version.\n- The speed control helps me learn Portuguese.\n- I am a truck driver and need this on the dashboard screen.\n- Bitte Android Auto unterstützen.\n- Love it.\n- Waiting for Android Auto since I installed it.\n- My whole family listens with it.\n- Really well made.\n- Price went up and nothing got better.\n\nQuestion: Which podcast do reviewers listen to most?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ },
+ "usage": {
+  "queue_time": 0.277259663,
+  "prompt_tokens": 217,
+  "prompt_time": 0.004624836,
+  "completion_tokens": 35,
+  "completion_time": 0.041969265,
+  "total_tokens": 252,
+  "total_time": 0.046594101,
+  "completion_tokens_details": {
+   "reasoning_tokens": 22
+  }
+ }
+}

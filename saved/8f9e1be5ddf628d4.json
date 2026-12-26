@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "Which error code does a user see when login fails?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't have information about a specific login error code for Pocketwave, and I can't check the review data from here, so I can't say which code users see."
+ }
+}

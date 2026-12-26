@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.3, 3 stars) Give us a sleep timer and I will give the last star.\n- (version 4.3, 1 stars) Power hungry since the last version.\n- (version 4.2, 4 stars) Would be perfect with a timer for bedtime.\n- (version 4.0, 1 stars) Crashes on start.\n- (version 4.1, 2 stars) Audio lag on Bluetooth, about a second behind.\n\nQuestion: On what date will version 4.4 be released?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

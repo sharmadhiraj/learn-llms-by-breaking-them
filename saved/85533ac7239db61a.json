@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- Really well made.\n- Skipping silence saves me hours.\n- Everything is out of sync on my wireless headphones.\n- My whole family listens with it.\n- Top of my battery usage list even on days I do not listen.\n- Signed out after the update and now it refuses my password.\n- Why is there a gap before the audio starts now?\n- Se cierra sola todo el tiempo.\n- I need it to stop after 45 minutes when I fall asleep.\n- Premium costs more than my music service.\n\nQuestion: After how many minutes does a user want playback to stop when falling asleep?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "After 45 minutes."
+ }
+}

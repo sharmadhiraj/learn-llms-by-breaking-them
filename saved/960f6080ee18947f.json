@@ -1,0 +1,115 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only what the tools return. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Which car model did a user say the audio lags in?"
+   },
+   {
+    "role": "assistant",
+    "content": "",
+    "tool_calls": [
+     {
+      "id": "call_1",
+      "type": "function",
+      "function": {
+       "name": "search_reviews",
+       "arguments": "{\"query\": \"audio lags in car\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_1",
+    "content": "- (version 4.1, 1 stars) Audio lags in my Mazda CX-5 but the radio is fine.\n- (version 4.1, 1 stars) Why is there a gap before the audio starts now?\n- (version 4.1, 1 stars) Noticeable audio delay with every pair of earbuds I own.\n- (version 4.1, 2 stars) Audio lag on Bluetooth, about a second behind.\n- (version 4.0, 4 stars) I listen in bed, so auto stop would help a lot."
+   }
+  ],
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_reviews",
+     "description": "Finds the 5 reviews closest to a query. Use it for details, never for counting.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string",
+        "description": "What to look for, e.g. battery overnight"
+       }
+      },
+      "required": [
+       "query"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "count_reviews",
+     "description": "Counts all reviews that match every filter. Use it for any how many question.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string",
+        "enum": [
+         "any",
+         "sound_delay",
+         "battery",
+         "downloads",
+         "ads",
+         "login",
+         "crash",
+         "sleep_timer",
+         "android_auto",
+         "price",
+         "praise"
+        ]
+       },
+       "version": {
+        "type": "string",
+        "enum": [
+         "any",
+         "4.0",
+         "4.1",
+         "4.2",
+         "4.3"
+        ]
+       },
+       "stars": {
+        "type": "string",
+        "enum": [
+         "any",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5"
+        ]
+       }
+      },
+      "required": [
+       "topic",
+       "version",
+       "stars"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "A user said the audio lags in their Mazda CX-5."
+ }
+}

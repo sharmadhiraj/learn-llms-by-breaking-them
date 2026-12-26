@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "How many times has the app been installed?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't have install count data for Pocketwave, so I can't tell you how many times the app has been installed."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.1, 2 stars) The yearly plan jumped to $39.99, no thanks.\n- (version 4.2, 1 stars) Had to uninstall, it was killing my charge.\n- (version 4.2, 2 stars) My Pixel 8 went from 80 to 20 percent overnight with the app closed.\n- (version 4.0, 1 stars) I understand you need money, but an ad per tap is too much.\n- (version 4.0, 1 stars) Login loop: enter password, back to the start.\n\nQuestion: How much money was paid back to the user who cancelled?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I don't know."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "Which screen reader does a blind listener say works perfectly?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I can't tell from here, since I don't have any review data loaded in this session, so I can't name the screen reader a blind listener praised."
+ }
+}

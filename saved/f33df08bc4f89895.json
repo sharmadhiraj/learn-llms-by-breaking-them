@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- The Google sign in button just spins.\n- Login fails with error E-417 every time.\n- Crash after crash since I changed phones.\n- Another subscription. Let me pay once.\n- Give us a sleep timer and I will give the last star.\n- Phone gets hot and dies by lunch.\n- The host laughs before I see them smile, or the other way round. Out of sync.\n- Viel zu teuer.\n- Says my account does not exist. I made it last year.\n- Episodes download again and again and fill my storage.\n\nQuestion: Which error code does a user see when login fails?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "E-417"
+ }
+}

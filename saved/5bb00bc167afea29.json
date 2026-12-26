@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-haiku-5-5",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence."
+   },
+   {
+    "role": "user",
+    "content": "Which country do most of the reviewers live in?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "I can't tell from here: I have no access to the Pocketwave review data or any tools to read files, so please share the dataset or export and I can count the countries for you."
+ }
+}

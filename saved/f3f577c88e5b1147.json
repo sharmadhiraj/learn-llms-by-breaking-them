@@ -1,0 +1,36 @@
+{
+ "request": {
+  "model": "openai/gpt-oss-20b",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.0, 4 stars) Please add a sleep timer.\n- (version 4.2, 4 stars) Would be perfect with a timer for bedtime.\n- (version 4.2, 3 stars) Bitte einen Sleep Timer einbauen.\n- (version 4.0, 3 stars) Every other player has a sleep timer. Why not this one?\n- (version 4.1, 4 stars) I wake up six episodes later. A bedtime timer please.\n\nQuestion: How many reviews ask for a sleep timer?"
+   }
+  ],
+  "temperature": 0,
+  "seed": 1,
+  "reasoning_effort": "low",
+  "include_reasoning": false,
+  "max_completion_tokens": 3500
+ },
+ "message": {
+  "role": "assistant",
+  "content": "5"
+ },
+ "usage": {
+  "queue_time": 0.273346521,
+  "prompt_tokens": 241,
+  "prompt_time": 0.013624828,
+  "completion_tokens": 30,
+  "completion_time": 0.031001638,
+  "total_tokens": 271,
+  "total_time": 0.044626466,
+  "completion_tokens_details": {
+   "reasoning_tokens": 20
+  }
+ }
+}

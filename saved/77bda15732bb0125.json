@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model": "claude-sonnet-5-6",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about user reviews of Pocketwave, a podcast app. Reply in one short sentence and write numbers as digits. Use only the reviews you are given. If they do not say, reply exactly: \"I don't know.\""
+   },
+   {
+    "role": "user",
+    "content": "Reviews:\n- (version 4.0, 1 stars) Had to create a second account to get in.\n- (version 4.0, 1 stars) Cannot sign in.\n- (version 4.1, 2 stars) Says my account does not exist. I made it last year.\n- (version 4.0, 1 stars) Too many ads.\n- (version 4.1, 2 stars) Five ads in a row before a ten minute episode.\n\nQuestion: How many reviews complain about signing in or their account?"
+   }
+  ]
+ },
+ "message": {
+  "role": "assistant",
+  "content": "3 reviews complain about signing in or their account."
+ }
+}
