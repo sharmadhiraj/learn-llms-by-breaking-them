@@ -76,6 +76,8 @@ So before you trust a score, read the answers behind it. Doing that here led to 
 ## Good to know
 
 - One run of 40 questions is small. 39 against 35 is a hint. 16 of 16 against 0 of 16 is an answer.
+- Ask a model the same thing twice and it may answer differently. Before you believe a small gap, run one version three times
+  and see how far its score moves on its own.
 - Here, plain code can check every answer, because the right ones are known. For open questions like "is this a good
   reply?", people often let a second model judge. Then you have to test the judge too.
 
