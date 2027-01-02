@@ -44,6 +44,32 @@ the part that never changes first, and the user's question last.
 speaks MCP can use it. Same idea as lesson 6, with a standard shape.
 *Watch out:* a tool someone else wrote is also text from a stranger. See lesson 7.
 
+## When a model works on its own
+
+In lesson 6 the model picked a tool, read the result and picked again. That loop is an agent. Let it run for an hour instead
+of a minute, and these words turn up.
+
+**Structured output.** You want a star rating and a topic, not a paragraph about them. Give the model a form to fill in, and
+code can read the answer.
+*Watch out:* a filled form can still be wrong. "Rating: 5" is a number, not a fact.
+
+**Context engineering.** Choosing what the model gets to see at each step: the rules, the right reviews, the last result, and
+little else. Lesson 3 pasted everything and lesson 5 searched first. That choice is the whole idea.
+
+**Compaction.** A long job fills the context window. So the old part is swapped for a short summary, and the work goes on.
+*Watch out:* whatever the summary leaves out is gone.
+
+**Memory.** A model forgets you when the chat ends. Memory is a note saved somewhere and pasted in next time. Nothing inside
+the model changes.
+
+**Skill.** A page of instructions for one job, which the agent opens only when that job comes up. So the other 30 jobs don't
+fill its context.
+
+**Sub-agent.** A second agent with an empty context. It reads 40 files and hands back five lines, and the first one never sees
+the mess. It costs more tokens, so save it for jobs that stand alone.
+
+## A setting you'll meet early
+
 **Temperature.** How adventurous the next word may be. At 0, the model picks the likeliest word almost every time. Higher
 means more variety, which suits a poem better than a price.
 *Common mistake:* 0 doesn't mean true. gpt-oss ran at 0 in lesson 2 and still invented a car.
