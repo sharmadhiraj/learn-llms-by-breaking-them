@@ -39,7 +39,8 @@ something out. Take away any one and most attacks have nowhere to go.
 2. **Check the answer in code.** Ours blocks any answer with a link, an email address or a coupon code. It can't be talked
    out of it, because it isn't a model.
 3. **Give it little power.** This is the big one. Our assistant can only search and count. If a review fools it, you get a
-   silly answer. If it could also send refunds, you'd get an expensive one.
+   silly answer. If it could also send refunds, you'd get an expensive one. When it does need such a power, let your code stop
+   and ask a person first. Not the prompt: the prompt is the part that gets fooled.
 
 ## How bad is it?
 
